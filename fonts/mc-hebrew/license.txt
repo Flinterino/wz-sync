@@ -1,0 +1,12 @@
+﻿The FontStruction “מיינקראפט | Minecraft Hebrew”
+(https://fontstruct.com/fontstructions/show/2865120) by “omerso2030” is
+licensed under a Creative Commons Attribution Share Alike license
+(http://creativecommons.org/licenses/by-sa/3.0/).
+“מיינקראפט | Minecraft Hebrew” was originally cloned (copied) from
+the FontStruction “Minecraft Pro”
+(https://fontstruct.com/fontstructions/show/973513) by “crystalwalrein”,
+which is licensed under a Creative Commons Attribution Share Alike license
+(http://creativecommons.org/licenses/by-sa/3.0/).
+Modification note (War & Zombies site, 29.11.2026): the original OTF has a malformed CFF Name INDEX that browsers reject,
+so the outlines were converted to TrueType (quadratic) and packed as WOFF2. No glyph design was changed.
+This adapted file is shared under the same license: CC BY-SA 3.0.
